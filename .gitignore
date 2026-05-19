@@ -1,0 +1,20 @@
+# Compiled objects
+obj/
+*.ali
+*.o
+
+# Executables
+bin/
+quick_sort
+quick_sort.exe
+
+# GPRbuild temporary files
+.gpr/
+
+# VS Code (Used to keep tasks.json but ignore user settings)
+.vscode/settings.json
+.vscode/.ropeproject
+
+# Other
+*.tmp
+*~
